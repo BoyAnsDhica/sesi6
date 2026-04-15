@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web 6</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <!-- navbar  -->
+    <div class="container"> 
+        <nav> 
+            <a href="index.html">HOME</a>
+            <a onclick=darkMode()>MODE</a>
+        </nav>
+     <h1>sesi 6</h1>
+    </div>
+    
+    <!-- navbar end  -->
+
+    <!-- innitializing func  -->
+
+    <script type="application/javascript">
+
+    let body = document.body;
+    
+    const darkLimit = 5;
+    let darkhit = 0;
+    let darkRemain;
+
+function darkMode(){
+    if (darkRemain == 1 ){
+        console.log('dark mode limit');
+        return;
+    }
+
+    darkhit += 1; 
+    darkRemain = darkLimit - darkhit;
+    console.log('sisa dark limit :', darkRemain);
+    console.log('klik dark mode sebanyak :', darkhit);
+    body.classList.toggle('dark');
+
+}
+  
+
+
+
+      
+
+    </script>
+
+
+    <!-- innitializing func  -->
+</body>
+</html>

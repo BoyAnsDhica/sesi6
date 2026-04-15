@@ -1,0 +1,46 @@
+*,
+html, body {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: white;
+    color: black;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.dark{
+      background-color: black;
+    color: white;
+}
+
+nav {
+    background-color: black;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 800;
+    font-size: x-large;
+    position: fixed;
+    bottom: 0;
+    padding: 15px;
+    width: 100%;
+}
+
+nav a {
+     text-decoration: none;
+     color: white;
+}
+
+nav a:hover{
+    transition: background-color .5s ease-in-out;
+    cursor: pointer;
+    background-color: brown;
+
+}
